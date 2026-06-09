@@ -1,0 +1,8 @@
+django>=5.0
+djangorestframework>=3.15
+psycopg[binary]>=3.1
+celery>=5.3
+confluent-kafka>=2.3
+redis>=5.0
+pyjwt>=2.8
+
